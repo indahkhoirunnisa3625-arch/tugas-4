@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Solutions - Landing Page</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="overflow-x-hidden">
+
+    <nav id="navbar" class="fixed top-0 w-full flex justify-between items-center px-10 py-6 z-50 text-white transition-all duration-500">
+        <div class="flex items-center space-x-2">
+            <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-black font-bold">C</div>
+            <span class="font-semibold tracking-widest uppercase text-sm">Coffee Solutions</span>
+        </div>
+        <div class="hidden md:flex space-x-8 text-sm uppercase tracking-wider">
+            <a href="#" class="hover:text-amber-200">Home</a>
+            <a href="#menu" class="hover:text-amber-200">Menu</a>
+            <a href="#media" class="hover:text-amber-200">Media</a>
+            <a href="#blog" class="hover:text-amber-200">Blog</a>
+            <a href="#contact" class="hover:text-amber-200">Contact</a>
+        </div>
+        <button class="text-xl">🔍</button>
+    </nav>
+
+    <section class="relative h-screen bg-black flex items-center overflow-hidden">
+        <div class="absolute inset-0 opacity-60" >
+            <img src="asset/foto awal.jfif" class="w-full h-full object-cover">
+        </div>
+        <div class="container mx-auto px-10 relative z-10 text-white" data-aos="fade-right">
+            <h3 class="hero-subtitle">Freshly Roasted</h3>
+            <h1 class="hero-title">COFFEE</h1>
+            <button class="btn-shop">Shop Now</button>
+        </div>
+        <div class="hero-curve"></div>
+    </section>
+
+    <section class="py-20 container mx-auto px-10">
+        <div class="text-center mb-16" data-aos="fade-up" id="menu">
+            <h2 class="section-title">Top Categories</h2>
+            <p class="text-gray-600 italic mt-2">Explore The Recent Most Bought Drinks This Week</p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="category-card" data-aos="zoom-in" data-aos-delay="100">
+                <img src="asset/foto kopi 1.jfif">
+                <div class="category-overlay">
+                    <h3 class="text-xl font-bold">Coffee Mocha</h3>
+                    <a href="#" class="view-more">View More</a>
+                </div>
+            </div>
+            <div class="category-card" data-aos="zoom-in" data-aos-delay="200">
+                <img src="asset/foto kopi 2.jfif">
+                <div class="category-overlay">
+                    <h3 class="text-xl font-bold uppercase">Espresso</h3>
+                    <a href="#" class="view-more">View More</a>
+                </div>
+            </div>
+            <div class="category-card" data-aos="zoom-in" data-aos-delay="300">
+                <img src="asset/foto kopi 3.jfif">
+                <div class="category-overlay">
+                    <h3 class="text-xl font-bold">Cappuccino</h3>
+                    <a href="#" class="view-more">View More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="flex flex-col items-center py-16" id="media">
+        <header class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold text-neutral-800 tracking-tight">TOP MILK SHAKES</h2>
+            <p class="text-neutral-600 mt-2">Explore The Recent Most Bought Shakes This Week</p>
+        </header>
+
+        <div class="w-full max-w-6xl px-4">
+            <div id="card-container" class="flex gap-6 overflow-x-auto py-8 no-scrollbar snap-x snap-mandatory">
+                
+                <div class="shake-card min-w-[300px] bg-card-nude rounded-[45px] p-8 relative snap-center shadow-xl shadow-black/5 transition-all duration-500">
+                    <div class="like-badge absolute top-6 left-6 bg-white/30 backdrop-blur-md px-3 py-1 rounded-full text-xs font-semibold text-neutral-700">
+                        👍 30 likes
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="asset/shake 1.png" alt="Mocha" class="h-48 drop-shadow-2xl floating-anim">
+                        <h3 class="text-xl font-bold mt-6 text-neutral-800">Mocha Shake</h3>
+                    </div>
+                    <div class="flex justify-between items-center mt-8">
+                        <span class="text-xl font-bold text-neutral-800">$20.00</span>
+                        <button class="bg-neutral-800 text-white text-xs font-bold px-6 py-3 rounded-full hover:bg-black transition-colors">BUY NOW</button>
+                    </div>
+                </div>
+
+                <div class="shake-card min-w-[300px] bg-card-nude rounded-[45px] p-8 relative snap-center shadow-xl shadow-black/5 transition-all duration-500">
+                    <div class="like-badge absolute top-6 left-6 bg-white/30 backdrop-blur-md px-3 py-1 rounded-full text-xs font-semibold text-neutral-700">
+                        👍 30 likes
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="asset/shake 2.png" alt="Lavender" class="h-48 drop-shadow-2xl floating-anim">
+                        <h3 class="text-xl font-bold mt-6 text-neutral-800">Lavender Shake</h3>
+                    </div>
+                    <div class="flex justify-between items-center mt-8">
+                        <span class="text-xl font-bold text-neutral-800">$20.00</span>
+                        <button class="bg-neutral-800 text-white text-xs font-bold px-6 py-3 rounded-full hover:bg-black transition-colors">BUY NOW</button>
+                    </div>
+                </div>
+
+                <div class="shake-card min-w-[300px] bg-card-nude rounded-[45px] p-8 relative snap-center shadow-xl shadow-black/5 transition-all duration-500">
+                    <div class="like-badge absolute top-6 left-6 bg-white/30 backdrop-blur-md px-3 py-1 rounded-full text-xs font-semibold text-neutral-700">
+                        👍 30 likes
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="asset/shake 3.png" alt="Caramel" class="h-48 drop-shadow-2xl floating-anim">
+                        <h3 class="text-xl font-bold mt-6 text-neutral-800">Caramel Shake</h3>
+                    </div>
+                    <div class="flex justify-between items-center mt-8">
+                        <span class="text-xl font-bold text-neutral-800">$20.00</span>
+                        <button class="bg-neutral-800 text-white text-xs font-bold px-6 py-3 rounded-full hover:bg-black transition-colors">BUY NOW</button>
+                    </div>
+                </div>
+                <div class="shake-card min-w-[300px] bg-card-nude rounded-[45px] p-8 relative snap-center shadow-xl shadow-black/5 transition-all duration-500">
+                    <div class="like-badge absolute top-6 left-6 bg-white/30 backdrop-blur-md px-3 py-1 rounded-full text-xs font-semibold text-neutral-700">
+                        👍 30 likes
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <img src="asset/shake 4.png" alt="Caramel" class="h-48 drop-shadow-2xl floating-anim">
+                        <h3 class="text-xl font-bold mt-6 text-neutral-800">Strawberry Shake</h3>
+                    </div>
+                    <div class="flex justify-between items-center mt-8">
+                        <span class="text-xl font-bold text-neutral-800">$20.00</span>
+                        <button class="bg-neutral-800 text-white text-xs font-bold px-6 py-3 rounded-full hover:bg-black transition-colors">BUY NOW</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="text-center mb-16 reveal" id="blog">
+        <h2 class="text-4xl md:text-5xl font-bold text-[#3E2723] mb-4 uppercase tracking-tight">Latest Blogs</h2>
+        <p class="text-lg text-[#5D4037] font-medium italic">Explore The Recent Most Bought Shakes This Week</p>
+    </div>
+
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <div class="card-perspective reveal" style="transition-delay: 100ms;">
+            <div class="card-inner bg-[#D7B4A3] rounded-[40px] p-6 shadow-xl hover:shadow-2xl transition-all h-full flex flex-col">
+                <div class="overflow-hidden rounded-[30px] mb-6">
+                    <img src="asset/Coffee shop 1.jfif" 
+                         alt="Coffee" class="card-img">
+                </div>
+                <h3 class="card-title">Coffee Connoisseur</h3>
+                <p class="card-text">
+                    Im Haryanti, A Coffee Enthusiast based in the North West of England. Im the founder, Author, and Chief Brew behind Coffeeblog.co.uk. Despite being asked many times, I'm not from Yorkshire.
+                </p>
+                <button class="btn-read-more">READ MORE</button>
+            </div>
+        </div>
+
+        <div class="card-perspective reveal" style="transition-delay: 200ms;">
+            <div class="card-inner bg-[#D7B4A3] rounded-[40px] p-6 shadow-xl hover:shadow-2xl transition-all h-full flex flex-col">
+                <div class="overflow-hidden rounded-[30px] mb-6">
+                    <img src="asset/coffe shop 2.webp" 
+                         alt="Friends at cafe" class="card-img">
+                </div>
+                <h3 class="card-title">Coffee Connoisseur</h3>
+                <p class="card-text">
+                    Im Haryanti, A Coffee Enthusiast based in the North West of England. Im the founder, Author, and Chief Brew behind Coffeeblog.co.uk. Despite being asked many times, I'm not from Yorkshire.
+                </p>
+                <button class="btn-read-more">READ MORE</button>
+            </div>
+        </div>
+
+        <div class="card-perspective reveal" style="transition-delay: 300ms;">
+            <div class="card-inner bg-[#D7B4A3] rounded-[40px] p-6 shadow-xl hover:shadow-2xl transition-all h-full flex flex-col">
+                <div class="overflow-hidden rounded-[30px] mb-6">
+                    <img src="asset/coffe shop 3.webp" 
+                         alt="Cafe interior" class="card-img">
+                </div>
+                <h3 class="card-title">Coffee Connoisseur</h3>
+                <p class="card-text">
+                    Im Haryanti, A Coffee Enthusiast based in the North West of England. Im the founder, Author, and Chief Brew behind Coffeeblog.co.uk. Despite being asked many times, I'm not from Yorkshire.
+                </p>
+                <button class="btn-read-more">READ MORE</button>
+            </div>
+        </div>
+    </div>
+<br>
+<br>
+
+    <footer class="bg-[#1A1A1A] text-white w-full pt-12" id="contact">
+        <div class="max-w-7xl mx-auto px-8 pb-12">
+            <hr class="border-gray-700 mb-12 opacity-50">
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+                <div class="footer-column">
+                    <h3 class="text-xl font-bold mb-6 tracking-wide">Products</h3>
+                    <ul class="space-y-4">
+                        <li><a href="#" class="footer-link">Shoes</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3 class="text-xl font-bold mb-6 tracking-wide">Category</h3>
+                    <ul class="space-y-4">
+                        <li><a href="#" class="footer-link">Men</a></li>
+                        <li><a href="#" class="footer-link">New in</a></li>
+                        <li><a href="#" class="footer-link">Weekly Pick</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3 class="text-xl font-bold mb-6 tracking-wide">Company Info</h3>
+                    <ul class="space-y-4">
+                        <li><a href="#" class="footer-link">About us</a></li>
+                        <li><a href="#" class="footer-link">Contact us</a></li>
+                        <li><a href="#" class="footer-link">Payment Options</a></li>
+                        <li><a href="#" class="footer-link">Track Order</a></li>
+                        <li><a href="#" class="footer-link">Support</a></li>
+                        <li><a href="#" class="footer-link">Vouchers</a></li>
+                        <li><a href="#" class="footer-link">Size Charts</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h3 class="text-xl font-bold mb-6 tracking-wide">Follow us</h3>
+                    <div class="flex space-x-6">
+                        <a href="#" class="social-icon"><i class="fab fa-instagram text-2xl"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f text-2xl"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube text-2xl"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="bottom-bar py-4 px-8">
+            <div class="max-w-7xl mx-auto flex flex-wrap justify-center gap-6 md:gap-12 text-sm text-[#D1C1B1]">
+                <a href="#" class="hover:text-white transition-colors">Data settings</a>
+                <a href="#" class="hover:text-white transition-colors">Cookie settings</a>
+                <a href="#" class="hover:text-white transition-colors">Privacy Policy</a>
+                <a href="#" class="hover:text-white transition-colors">Terms And Conditions</a>
+                <a href="#" class="hover:text-white transition-colors">Imprint</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
